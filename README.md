@@ -121,3 +121,22 @@ I got all my design choices from the Youtube tutorial that is linked for this do
 References:
 
 Computer Infinite (2025) How to Create a Simple Calculator App in Android Studio (Kotlin) | 4 Button UI Tutorial. 28 August. Available at: https://www.youtube.com/watch?v=N5TwHcsMlh4
+
+AI usage: 
+
+<img width="306" height="308" alt="AI1" src="https://github.com/user-attachments/assets/d7b37ea1-5c6a-46a6-bc97-fdb2db3ddea2" />
+<img width="295" height="326" alt="AI2" src="https://github.com/user-attachments/assets/f7ad2b26-cd96-4992-80d2-50fe59acdfe4" />
+<img width="282" height="165" alt="AI3" src="https://github.com/user-attachments/assets/6f2b371c-4a84-422c-ba8b-1126f8b9c1ae" />
+<img width="307" height="177" alt="AI4" src="https://github.com/user-attachments/assets/dbf184be-005c-4ad8-b950-c237bb18deeb" />
+<img width="345" height="335" alt="AI5" src="https://github.com/user-attachments/assets/42b61457-99b0-4a7b-8e9f-5baac9fc35c1" />
+<img width="355" height="335" alt="AI6" src="https://github.com/user-attachments/assets/2e524633-b1aa-488a-b95d-a4d2c064f673" />
+<img width="309" height="153" alt="AI7" src="https://github.com/user-attachments/assets/b878092c-1106-4de0-b639-652074a3ae9d" />
+<img width="340" height="324" alt="AI8" src="https://github.com/user-attachments/assets/bdc07d84-6484-4d6e-8ff7-ce7cb64e3145" />
+<img width="324" height="307" alt="AI9" src="https://github.com/user-attachments/assets/40cea501-7d61-41b6-83f7-aebff05b1b03" />
+<img width="314" height="273" alt="AI10" src="https://github.com/user-attachments/assets/50562ad1-934c-4985-9113-714a354e4a0e" />
+<img width="394" height="176" alt="AI11" src="https://github.com/user-attachments/assets/db083e49-1e19-4138-86aa-57fcae190d18" />
+<img width="359" height="299" alt="AI12" src="https://github.com/user-attachments/assets/1193e683-058e-478e-ae4e-3e24128aef50" />
+<img width="315" height="310" alt="AI13" src="https://github.com/user-attachments/assets/8ded5a57-d6ec-4f41-ac0d-0b1f710b9318" />
+<img width="352" height="312" alt="AI14" src="https://github.com/user-attachments/assets/5ac8c9d3-e7f6-4b9a-941a-91011240a6ef" />
+<img width="336" height="324" alt="AI15" src="https://github.com/user-attachments/assets/4436ea11-321e-4d12-ab13-3a1aedac0185" />
+<img width="291" height="283" alt="AI16" src="https://github.com/user-attachments/assets/25ac817f-0620-4e41-be60-19991dfb02f3" />
