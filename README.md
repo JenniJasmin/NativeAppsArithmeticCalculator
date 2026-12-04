@@ -86,4 +86,4 @@ I got all my design choices from the Youtube tutorial that is linked for this do
 
 
 References:
-https://www.youtube.com/watch?v=N5TwHcsMlh4
+Computer Infinite (2025) How to Create a Simple Calculator App in Android Studio (Kotlin) | 4 Button UI Tutorial. 28 August. Available at: https://www.youtube.com/watch?v=N5TwHcsMlh4
