@@ -1,28 +1,37 @@
 Native mobile apps
 
 App Overview
+
 Developer: Jenni Halminen - 1408980
+
 App title: Arithmetic Calculator
+
 Core Functionalities: 
-	Basic UI - must
+
+Basic UI - must
+	
 The calculator app has a clean layout and multiple functional buttons and text fields.
 
-	Basic interactivity - must
+Basic interactivity - must
+	
 The buttons work as expected, entering two numbers and pressing plus 
 adds the numbers together. The app shows clear error messages for
 invalid actions, such as when the user is leaving one field empty when  
 doing their calculation.
 
 State management - must
+
 Covered with orientation of the app. When rotating from landscape to
 portrait the layout doesn’t break, nor does the data inserted get lost.
 
-	Architecture components - should
+Architecture components - should
+
 By using classes on my code and making the code easily readable, it 
 Would be easy to add more screens to continue the app. It is also easy
 To find out if there are any mistakes on the code.
  
-	Error handling - should
+Error handling - should
+
 This app doesn’t need an internet connection, so it will not fail if the connection is dropped.
 
 I used API level 37 when creating this app.
