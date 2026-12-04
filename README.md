@@ -32,10 +32,9 @@ UI/UX Design & The View Layer
 Orientation of the app
 Here’s screenshots of my calculator app when it is in portrait mode, then calculation added to it and while there is a calculation the orientation has been turned landscape and it saves the result.
 
-<img width="743" height="340" alt="cal3" src="https://github.com/user-attachments/assets/dffb6acb-ee09-4b1f-bdc3-1708ba62bcd0" />
-<img width="121" height="262" alt="cal2" src="https://github.com/user-attachments/assets/62ddd8d0-7a0e-4ffc-9160-9e76a29da5fa" />
 <img width="120" height="262" alt="cal1" src="https://github.com/user-attachments/assets/f61e3e21-d1e8-4113-8b5a-9390d35d357a" />
-
+<img width="121" height="262" alt="cal2" src="https://github.com/user-attachments/assets/62ddd8d0-7a0e-4ffc-9160-9e76a29da5fa" />
+<img width="743" height="340" alt="cal3" src="https://github.com/user-attachments/assets/dffb6acb-ee09-4b1f-bdc3-1708ba62bcd0" />
 
 
 UI structure
